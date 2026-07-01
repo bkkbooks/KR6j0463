@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0463/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 無能勝大明心陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1235.xml
+    old_id: T21n1235
+hash: sha256:7e504a5732d505a83f406b4241ded250a48f1ee4224f13e6d63b23984a1980ee
