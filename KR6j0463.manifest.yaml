@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0463_000.yaml, hash: 'sha256:7e504a5732d505a83f406b4241ded250a48f1ee4224f13e6d63b23984a1980ee'}
-  - {seq: 1, filename: KR6j0463_001.yaml, hash: 'sha256:7f962012cda65815a24f0132d8c3a2dcac45f3982a421c95575e09e09b4aa9dc'}
+  - {seq: 1, filename: KR6j0463_001.yaml, hash: 'sha256:215a97e00e4c80cd2b2e97e445eaeb2dcb0d73cb4c6b10dcf8935c6bb24c156d'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0463_001.markers.yaml, hash: 'sha256:f024360d5571b8cde2a4ff54a286a7cf3676b1ad5e777be67c18687aec8f9da9'}
+  - {seq: 0, role: markers, filename: assets/KR6j0463_000.markers.yaml, hash: 'sha256:64fac8c5e6f69474011a4364c497c490c9131db4963f7092254313b8a144d61d'}
+  - {seq: 1, role: markers, filename: assets/KR6j0463_001.markers.yaml, hash: 'sha256:86241ba1ea492973f2a6963094b3f3de1f67bebedad7d622d30cbfc32565edde'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 無能勝大明心陀羅尼經
   type: juan
   level: 1
-hash: sha256:f2bcc4dab4def3a02621c8876a0c2fa5fca33cfd80a6abe0985dae517b13a4b1
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a4d5744dda3ae433117543c18f95c8ea32fe5209085ec1cf54d783d18898e046
